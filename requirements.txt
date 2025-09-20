@@ -1,0 +1,6 @@
+google-genai
+gradio
+plotly
+pandas
+wordcloud
+matplotlib
